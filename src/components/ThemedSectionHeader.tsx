@@ -12,7 +12,7 @@ export function ThemedSectionHeader({ title, onSeeAll }: Props) {
     <View style={styles.row}>
       <Text style={styles.title}>{title}</Text>
       <Pressable onPress={onSeeAll}>
-        <Text style={styles.seeAll}>See all ›</Text>
+        <Text style={styles.seeAll}>View more ›</Text>
       </Pressable>
     </View>
   );

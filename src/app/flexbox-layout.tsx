@@ -18,8 +18,8 @@ export default function FlexboxLayoutScreen() {
     <SafeAreaView style={styles.root} edges={['top']}>
       {/* HEADER – fixed */}
       <View style={styles.header}>
-        <Text style={styles.headerTitle}>Total Investment</Text>
-        <Text style={styles.headerAmount}>$4,251.56</Text>
+        <Text style={styles.headerTitle}>Portfolio Balance</Text>
+        <Text style={styles.headerAmount}>$6,842.19</Text>
       </View>
 
       {/* BODY – takes remaining space and scrolls */}
@@ -41,14 +41,14 @@ export default function FlexboxLayoutScreen() {
               style={StyleSheet.absoluteFill}
             />
             <View style={styles.mapOverlay}>
-              <Text style={styles.mapTitle}>Your Impact Map</Text>
+              <Text style={styles.mapTitle}>My Green Footprint</Text>
             </View>
           </View>
 
           <View style={styles.sectionHeader}>
-            <Text style={styles.sectionTitle}>Available Stocks</Text>
+            <Text style={styles.sectionTitle}>Sustainable Picks</Text>
             <Pressable>
-              <Text style={styles.seeAll}>See all ›</Text>
+              <Text style={styles.seeAll}>View more ›</Text>
             </Pressable>
           </View>
 
@@ -59,14 +59,14 @@ export default function FlexboxLayoutScreen() {
           >
             <StockCard
               image="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=400"
-              name="Millmando"
+              name="Solara"
               returnText="15.8% returns in 3 months"
               risk="0.523"
             />
             <StockCard
               image="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=400"
-              name="Millmando"
-              returnText="7.5% returns in 9 months"
+              name="Evergreen"
+              returnText="9.2% returns in 9 months"
               risk="0.267"
             />
           </ScrollView>
@@ -83,7 +83,7 @@ export default function FlexboxLayoutScreen() {
       <View style={styles.footer}>
         <FooterTab icon="🏠" label="Home" active />
         <FooterTab icon="⚡" label="Energy" />
-        <FooterTab icon="🌿" label="Invest" />
+        <FooterTab icon="🌿" label="Portfolio" />
         <FooterTab icon="📰" label="Feed" />
       </View>
     </SafeAreaView>

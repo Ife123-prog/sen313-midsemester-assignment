@@ -17,13 +17,13 @@ export default function FeedScreen() {
 
       <SafeAreaView style={styles.topSafe}>
         <View style={styles.badge}>
-          <Text style={styles.badgeText}>BFTL</Text>
+          <Text style={styles.badgeText}>GREEN</Text>
         </View>
       </SafeAreaView>
 
       <View style={styles.headlineContainer}>
         <Text style={styles.headline}>
-          Creating{'\n'}energy{'\n'}hurricanes in{'\n'}the{'\n'}environment.
+          Sharing progress{'\n'}for a{'\n'}greener tomorrow.
         </Text>
       </View>
     </View>

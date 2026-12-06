@@ -5,13 +5,13 @@ export default function TabLayout() {
   return (
     <Tabs
       screenOptions={{
-        tabBarActiveTintColor: '#22C55E',
-        tabBarInactiveTintColor: '#64748B',
+        tabBarActiveTintColor: '#34D399',
+        tabBarInactiveTintColor: '#94A3B8',
         headerShown: false,
         tabBarStyle: {
           backgroundColor: '#0B0F1A',
           borderTopWidth: 0,
-          height: 85,
+          height: 78,
           paddingBottom: 20,
           paddingTop: 8,
         },
@@ -44,7 +44,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="invest"
         options={{
-          title: 'Invest',
+          title: 'Portfolio',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="leaf" size={size} color={color as string | undefined} />
           ),

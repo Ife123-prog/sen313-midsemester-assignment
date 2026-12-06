@@ -20,13 +20,13 @@ export default function EnergyScreen() {
 
       <SafeAreaView style={styles.topSafe}>
         <View style={styles.badge}>
-          <Text style={styles.badgeText}>BFTL</Text>
+          <Text style={styles.badgeText}>GREEN</Text>
         </View>
       </SafeAreaView>
 
       <View style={styles.headlineContainer}>
         <Text style={styles.headline}>
-          Creating{'\n'}energy{'\n'}hurricanes in{'\n'}the{'\n'}environment.
+          Building a{'\n'}cleaner future{'\n'}through renewable{'\n'}energy.
         </Text>
       </View>
     </View>

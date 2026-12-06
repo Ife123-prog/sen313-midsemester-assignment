@@ -5,9 +5,9 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 export default function PlatformCardScreen() {
   return (
     <SafeAreaView style={styles.safe}>
-      <Text style={styles.title}>Platform Shadow Card</Text>
+      <Text style={styles.title}>Platform Investment Card</Text>
       <Text style={styles.subtitle}>
-        Run on iOS Simulator and Android Emulator to verify the difference.
+        Compare the card appearance on iOS and Android devices.
       </Text>
 
       <View style={styles.card}>
@@ -18,7 +18,7 @@ export default function PlatformCardScreen() {
           style={styles.cardImage}
         />
         <View style={styles.cardBody}>
-          <Text style={styles.cardTitle}>Millmando Solar</Text>
+          <Text style={styles.cardTitle}>Solara Solar</Text>
           <Text style={styles.cardMeta}>15.8% returns · Risk 0.523</Text>
         </View>
       </View>

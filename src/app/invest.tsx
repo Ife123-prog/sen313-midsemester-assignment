@@ -4,7 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 export default function InvestScreen() {
   return (
     <SafeAreaView style={styles.container}>
-      <Text style={styles.text}>Invest Screen</Text>
+      <Text style={styles.text}>Investment Portfolio</Text>
     </SafeAreaView>
   );
 }

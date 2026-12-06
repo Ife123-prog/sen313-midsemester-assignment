@@ -4,7 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 export default function EnergyScreen() {
   return (
     <SafeAreaView style={styles.container}>
-      <Text style={styles.text}>Energy Screen</Text>
+      <Text style={styles.text}>Renewable Energy</Text>
     </SafeAreaView>
   );
 }
