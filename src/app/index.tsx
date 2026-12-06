@@ -136,6 +136,7 @@ const styles = StyleSheet.create({
   totalCard: {
     backgroundColor: '#151B2E',
     borderRadius: 16,
+    overflow: 'hidden',
     padding: 18,
     flexDirection: 'row',
     justifyContent: 'space-between',
@@ -143,6 +144,10 @@ const styles = StyleSheet.create({
     marginBottom: 16,
     borderWidth: 1,
     borderColor: '#1E293B',
+  },
+  totalOverlay: {
+    ...StyleSheet.absoluteFill,
+    backgroundColor: 'rgba(0,0,0,0.28)',
   },
   totalLeft: {
     gap: 4,

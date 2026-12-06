@@ -60,6 +60,16 @@ export default function TabLayout() {
           ),
         }}
       />
+
+      <Tabs.Screen
+        name="list-perf"
+        options={{
+          title: 'Performance',
+          tabBarIcon: ({ color, size }) => (
+            <Ionicons name="analytics" size={size} color={color as string | undefined} />
+          ),
+        }}
+      />
     </Tabs>
   );
 }

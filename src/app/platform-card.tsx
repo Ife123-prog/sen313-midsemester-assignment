@@ -10,16 +10,18 @@ export default function PlatformCardScreen() {
         Compare the card appearance on iOS and Android devices.
       </Text>
 
-      <View style={styles.card}>
-        <Image
-          source={{
-            uri: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600',
-          }}
-          style={styles.cardImage}
-        />
-        <View style={styles.cardBody}>
-          <Text style={styles.cardTitle}>Solara Solar</Text>
-          <Text style={styles.cardMeta}>15.8% returns · Risk 0.523</Text>
+      <View style={styles.cardShadow}>
+        <View style={styles.card}>
+          <Image
+            source={{
+              uri: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600',
+            }}
+            style={styles.cardImage}
+          />
+          <View style={styles.cardBody}>
+            <Text style={styles.cardTitle}>Solara Solar</Text>
+            <Text style={styles.cardMeta}>15.8% returns · Risk 0.523</Text>
+          </View>
         </View>
       </View>
     </SafeAreaView>
@@ -43,13 +45,7 @@ const styles = StyleSheet.create({
     fontSize: 13,
     marginBottom: 24,
   },
-  card: {
-    backgroundColor: '#151B2E',
-    borderRadius: 16,
-    overflow: 'hidden',
-    borderWidth: 1,
-    borderColor: '#1E293B',
-
+  cardShadow: {
     // iOS uses shadow*, Android uses elevation
     ...Platform.select({
       ios: {
@@ -63,6 +59,13 @@ const styles = StyleSheet.create({
       },
       default: {},
     }),
+  },
+  card: {
+    backgroundColor: '#151B2E',
+    borderRadius: 16,
+    overflow: 'hidden',
+    borderWidth: 1,
+    borderColor: '#1E293B',
   },
   cardImage: {
     width: '100%',
