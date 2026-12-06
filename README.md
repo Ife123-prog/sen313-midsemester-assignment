@@ -70,5 +70,3 @@ After starting the Expo app, navigate to:
 - `/platform-card` → Task 3
 - `/themed-demo` → Task 4
 ```
-
-Just create a file named `README.md` in the root of your project, paste the content above, commit, and push.
